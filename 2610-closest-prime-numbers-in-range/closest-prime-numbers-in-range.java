@@ -12,8 +12,8 @@ class Solution {
                     arr[1]=i;
                 }
                 prev=i;
-                /*if(minDiff<=2)
-                break;*/
+                if(minDiff<=2)
+                break;
             }
         }
         return arr;
