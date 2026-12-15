@@ -1,6 +1,6 @@
 class Solution {
     public int gcdOfOddEvenSums(int n) {
-        int i=2,j=1,k=0,sume=0,sumo=0;
+        /*int i=2,j=1,k=0,sume=0,sumo=0;
         while(k<=n){
             sume=sume+j;
             j=j+2;
@@ -15,5 +15,7 @@ class Solution {
             sumo=sumo-sume;
         }
         return sume-1;
+        */
+        return n;
     }
 }
